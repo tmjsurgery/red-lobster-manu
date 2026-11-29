@@ -12,7 +12,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://redlobstermenu.site"),
+  metadataBase: new URL("https://www.redlobstermenu.site"),
   robots: {
     index: true,
     follow: true,
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     title: "Red Lobster Menu - Official Fresh Seafood",
     description:
       "Explore the complete Red Lobster menu with official fresh seafood prices for 2026. Discover lobster feasts, shrimp specials, $10 lunch deals, and calorie guides.",
-    url: "https://redlobstermenu.site",
+    url: "https://www.redlobstermenu.site",
     siteName: "Red Lobster Menu - Official Fresh Seafood",
     locale: "en_US",
     type: "website",
@@ -71,22 +71,22 @@ const globalJsonLd = {
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://redlobstermenu.site/#website",
-      "url": "https://redlobstermenu.site/",
+      "@id": "https://www.redlobstermenu.site/#website",
+      "url": "https://www.redlobstermenu.site/",
       "name": "The Red Lobster Menu Guide",
       "description": "Guide to Red Lobster menu and prices.",
       "publisher": {
-        "@id": "https://redlobstermenu.site/#organization"
+        "@id": "https://www.redlobstermenu.site/#organization"
       }
     },
     {
       "@type": "Organization",
-      "@id": "https://redlobstermenu.site/#organization",
+      "@id": "https://www.redlobstermenu.site/#organization",
       "name": "The Red Lobster Menu Guide",
-      "url": "https://redlobstermenu.site/",
+      "url": "https://www.redlobstermenu.site/",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://redlobstermenu.site/favicon-96x96.png"
+        "url": "https://www.redlobstermenu.site/favicon-96x96.png"
       }
     }
   ]

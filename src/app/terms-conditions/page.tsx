@@ -11,7 +11,7 @@ export const metadata = {
   openGraph: {
     title: "Terms & Conditions | Red Lobster Guide",
     description: "Terms and conditions for using the Red Lobster Guide website.",
-    url: "https://redlobstermenu.site/terms-conditions",
+    url: "https://www.redlobstermenu.site/terms-conditions",
     type: "website",
   },
   twitter: {

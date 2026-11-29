@@ -13,7 +13,7 @@ export const metadata = {
   openGraph: {
     title: "Contact Red Lobster Menu Guide | Get in Touch",
     description: "Have a question, feedback, or want to report an issue on RedLobsterMenu.site? Contact our team of seafood enthusiasts.",
-    url: "https://redlobstermenu.site/contact",
+    url: "https://www.redlobstermenu.site/contact",
     type: "website",
   },
   twitter: {

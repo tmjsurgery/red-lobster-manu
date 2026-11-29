@@ -14,7 +14,7 @@ export const metadata = {
   openGraph: {
     title: "Red Lobster Menu FAQs: Prices, Calories & Ordering 2026",
     description: "Common questions about the Red Lobster menu answered: 2026 prices and calories.",
-    url: "https://redlobstermenu.site/faq",
+    url: "https://www.redlobstermenu.site/faq",
     type: "website",
   },
   twitter: {

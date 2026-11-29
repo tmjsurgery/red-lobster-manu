@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: "Red Lobster Appetizers Menu & Prices 2026: Starters & Dips",
     description:
       "Full 2026 Red Lobster appetizers menu: coconut shrimp, stuffed mushrooms, mozzarella cheesesticks, and shareable dips.",
-    url: "https://redlobstermenu.site/appetizers",
+    url: "https://www.redlobstermenu.site/appetizers",
     type: "website",
   },
   twitter: {

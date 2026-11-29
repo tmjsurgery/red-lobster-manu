@@ -11,7 +11,7 @@ export const metadata = {
   openGraph: {
     title: "Disclaimer | Red Lobster Guide",
     description: "Important legal disclaimer regarding this independent consumer resource.",
-    url: "https://redlobstermenu.site/disclaimer",
+    url: "https://www.redlobstermenu.site/disclaimer",
     type: "website",
   },
   twitter: {

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: "Red Lobster Lunch Menu: Prices, $10 Specials & Calories 2026",
     description:
       "Explore the 2026 Red Lobster lunch menu: $10 specials, power bowls, daily deals, lunch hours 11 AM–3 PM, and calorie counts.",
-    url: "https://redlobstermenu.site/lunch-menu",
+    url: "https://www.redlobstermenu.site/lunch-menu",
     type: "website",
   },
   twitter: {
@@ -33,13 +33,13 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://redlobstermenu.site/lunch-menu",
-      url: "https://redlobstermenu.site/lunch-menu",
+      "@id": "https://www.redlobstermenu.site/lunch-menu",
+      url: "https://www.redlobstermenu.site/lunch-menu",
       name: "Red Lobster Lunch Menu With Prices 2026",
       description:
         "Full Red Lobster lunch menu with prices for 2026. $10 specials, daily deals, lunch hours 11 AM–3 PM, new items, and calorie guide.",
       inLanguage: "en-US",
-      isPartOf: { "@id": "https://redlobstermenu.site/" },
+      isPartOf: { "@id": "https://www.redlobstermenu.site/" },
     },
     {
       "@type": "Restaurant",
@@ -51,7 +51,7 @@ const jsonLd = {
       hasMenu: {
         "@type": "Menu",
         name: "Red Lobster Lunch Menu 2026",
-        url: "https://redlobstermenu.site/lunch-menu",
+        url: "https://www.redlobstermenu.site/lunch-menu",
       },
     },
   ],
@@ -181,7 +181,10 @@ export default function LunchMenuPage() {
                 When Is the Lunch Menu Served?
               </h2>
               <p className="text-gray-700 text-sm md:text-base leading-relaxed">
-                The Red Lobster lunch menu runs <strong>Monday through Friday from 11:00 AM to 3:00 PM</strong> at participating locations across the United States. Guests enjoy prompt service tailored for workday lunch breaks, lunch-proportioned entrées, one included side, and unlimited warm Cheddar Bay Biscuits.
+                The Red Lobster lunch menu runs <strong>Monday through Friday from 11:00 AM to 3:00 PM</strong> at participating locations across the United States. Guests enjoy prompt service tailored for workday lunch breaks, lunch-proportioned entrées, one included side, and unlimited warm Cheddar Bay Biscuits. Looking for quick budget picks? Read our{" "}
+                <Link href="/blog/red-lobster-lunch-menu-under-15-2026" className="text-[#B33A3A] font-bold hover:underline">
+                  Red Lobster Lunch Menu Under $15 Guide &rarr;
+                </Link>
               </p>
             </div>
             <div className="bg-white border border-[#EAD9D9] rounded-2xl p-5 text-center shadow-sm">

@@ -12,7 +12,7 @@ export const metadata = {
   openGraph: {
     title: "About Red Lobster Menu Guide",
     description: "Learn about RedLobsterMenu.site — an independent fan guide for Red Lobster's menu, prices, and deals.",
-    url: "https://redlobstermenu.site/about",
+    url: "https://www.redlobstermenu.site/about",
     type: "website",
   },
   twitter: {

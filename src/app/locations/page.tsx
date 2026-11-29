@@ -13,7 +13,7 @@ export const metadata = {
   openGraph: {
     title: "Red Lobster Menu & Restaurant Locations Near You 2026",
     description: "Find Red Lobster locations near you and check if they offer dine-in, curbside pickup, or delivery.",
-    url: "https://redlobstermenu.site/locations",
+    url: "https://www.redlobstermenu.site/locations",
     type: "website",
   },
   twitter: {
@@ -29,7 +29,7 @@ export default function LocationsPage() {
     "@type": "WebPage",
     "name": "Red Lobster Locations Guide 2026",
     "description": "Find Red Lobster locations near you.",
-    "url": "https://redlobstermenu.site/locations"
+    "url": "https://www.redlobstermenu.site/locations"
   };
 
   return (

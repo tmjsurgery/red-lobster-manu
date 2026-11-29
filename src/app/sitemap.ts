@@ -6,7 +6,7 @@ const BASE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ||
   (process.env.VERCEL_PROJECT_PRODUCTION_URL
     ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-    : "https://redlobstermenu.site");
+    : "https://www.redlobstermenu.site");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = [
@@ -46,8 +46,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogPages = blogPosts.map((post) => ({
     url: `${BASE_URL}/blog/${post.slug}`,
     lastModified: new Date(post.date),
-    changeFrequency: "monthly" as const,
-    priority: 0.6,
+    changeFrequency: "weekly" as const,
+    priority: 0.8,
   }));
 
   return [...staticPages, ...categoryPages, ...blogPages];

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Red Lobster Coupons & Promo Codes 2026 | Verified Deals",
     description: "Get the latest verified Red Lobster coupons, promo codes, and daily deals for 2026. Save 20% on online orders or get $5 off.",
-    url: "https://redlobstermenu.site/coupons",
+    url: "https://www.redlobstermenu.site/coupons",
     type: "website",
   },
   twitter: {

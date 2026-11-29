@@ -19,7 +19,7 @@ export const metadata = {
     title: "Red Lobster Menu & Prices 2026 – Complete Food & Calorie Guide",
     description:
       "Explore the complete Red Lobster menu with official fresh seafood prices for 2026: lobster feasts, shrimp specials, $10 lunch deals, and calorie guides.",
-    url: "https://redlobstermenu.site",
+    url: "https://www.redlobstermenu.site",
     type: "website",
   },
   twitter: {
@@ -411,6 +411,15 @@ export default function Home() {
                 </div>
               </Link>
             ))}
+          </div>
+          <div className="text-center mt-8">
+            <Link
+              href="/blog"
+              className="inline-flex items-center gap-2 px-6 py-3 bg-[#B33A3A] text-white font-bold text-sm rounded-full hover:bg-[#992F2F] transition-colors shadow-sm"
+            >
+              <span>View All Blog Guides &amp; Cheap Lunch Deals</span>
+              <span aria-hidden="true">&rarr;</span>
+            </Link>
           </div>
         </section>
 

@@ -11,7 +11,7 @@ export const metadata = {
   openGraph: {
     title: "Privacy Policy | Red Lobster Guide",
     description: "Privacy Policy and consumer disclosures for the Red Lobster Guide website.",
-    url: "https://redlobstermenu.site/privacy-policy",
+    url: "https://www.redlobstermenu.site/privacy-policy",
     type: "website",
   },
   twitter: {

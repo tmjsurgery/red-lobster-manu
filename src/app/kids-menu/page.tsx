@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: "Red Lobster Menu: Kids Meals, Prices & Calories Guide 2026",
     description:
       "Explore the official Red Lobster kids menu: meals for ages 12 & under from $7.99, calorie counts, healthy sides, and unlimited biscuits.",
-    url: "https://redlobstermenu.site/kids-menu",
+    url: "https://www.redlobstermenu.site/kids-menu",
     type: "website",
   },
   twitter: {

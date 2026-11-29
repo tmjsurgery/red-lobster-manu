@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: "Red Lobster Menu Specials & Daily Deals 2026",
     description:
       "Explore official 2026 Red Lobster menu specials: daily deals, $10 lunch promotions, Endless Shrimp, and coupon savings.",
-    url: "https://redlobstermenu.site/specials",
+    url: "https://www.redlobstermenu.site/specials",
     type: "website",
   },
   twitter: {

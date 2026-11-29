@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: "Red Lobster Dinner Menu 2026: Prices, Calories & Family Meals",
     description:
       "Red Lobster dinner menu 2026 with prices and calories. Family meals for four from $51.99, feasts, shrimp, lobster, and Cheddar Bay Biscuits.",
-    url: "https://redlobstermenu.site/dinner-menu",
+    url: "https://www.redlobstermenu.site/dinner-menu",
     type: "article",
   },
   twitter: {

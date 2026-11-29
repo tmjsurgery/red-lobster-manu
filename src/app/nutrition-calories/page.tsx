@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     title: "Red Lobster Menu Nutrition & Calories 2026",
     description:
       "Complete 2026 calorie and nutrition guide for the Red Lobster menu. Low-calorie seafood picks, keto options, protein counts, and biscuits.",
-    url: "https://redlobstermenu.site/nutrition-calories",
+    url: "https://www.redlobstermenu.site/nutrition-calories",
     type: "website",
   },
   twitter: {

@@ -12,7 +12,7 @@ export const metadata = {
   openGraph: {
     title: "Red Lobster Menu: Allergen & Nutrition Guide 2026",
     description: "Complete Red Lobster menu allergen and nutrition guide for 2026. Find gluten-free options and calorie counts.",
-    url: "https://redlobstermenu.site/nutrition-allergen-guide",
+    url: "https://www.redlobstermenu.site/nutrition-allergen-guide",
     type: "article",
   },
   twitter: {

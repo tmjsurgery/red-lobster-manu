@@ -13,7 +13,7 @@ export const metadata = {
   openGraph: {
     title: "Red Lobster Menu: Happy Hour Deals & Times 2026 | Guide",
     description: "Explore Red Lobster menu happy hour specials for 2026. Weekdays 3:00–6:00 PM with $5 drinks.",
-    url: "https://redlobstermenu.site/happy-hour",
+    url: "https://www.redlobstermenu.site/happy-hour",
     type: "article",
   },
   twitter: {

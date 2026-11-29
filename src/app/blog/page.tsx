@@ -19,17 +19,17 @@ export default function BlogListingPage() {
     "@type": "Blog",
     "name": "Red Lobster Guide Blog",
     "description": "Read our latest articles, guides, and reviews about dining at Red Lobster.",
-    "url": "https://redlobstermenu.site/blog",
+    "url": "https://www.redlobstermenu.site/blog",
     "blogPost": blogPosts.map((post) => ({
       "@type": "BlogPosting",
       "headline": post.title,
-      "image": `https://redlobstermenu.site${post.image}`,
+      "image": `https://www.redlobstermenu.site${post.image}`,
       "datePublished": new Date(post.date).toISOString(),
       "author": {
         "@type": "Person",
         "name": post.author
       },
-      "url": `https://redlobstermenu.site/blog/${post.slug}`
+      "url": `https://www.redlobstermenu.site/blog/${post.slug}`
     }))
   };
 

@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
     openGraph: {
       title: `Red Lobster ${category.name} Menu Prices & Calories 2026`,
       description: `Complete Red Lobster menu for ${category.name} with 2026 prices, calories, and item details.`,
-      url: `https://redlobstermenu.site/menu/${category.slug}`,
+      url: `https://www.redlobstermenu.site/menu/${category.slug}`,
       type: "website",
     },
     twitter: {
@@ -71,7 +71,7 @@ export default async function CategoryMenuPage({ params }: { params: Promise<{ c
     "@type": "ItemList",
     "name": `Red Lobster ${category.name} Menu`,
     "description": category.description,
-    "url": `https://redlobstermenu.site/menu/${category.slug}`,
+    "url": `https://www.redlobstermenu.site/menu/${category.slug}`,
     "numberOfItems": categoryItems.length,
     "itemListElement": categoryItems.map((item, index) => {
       const priceVal = (item.price || item.estimatedPrice).replace(/[^0-9.]/g, "").split("-")[0] || "0";
@@ -80,7 +80,7 @@ export default async function CategoryMenuPage({ params }: { params: Promise<{ c
         "position": index + 1,
         "name": item.name,
         "description": item.description,
-        "url": `https://redlobstermenu.site/menu/${category.slug}`,
+        "url": `https://www.redlobstermenu.site/menu/${category.slug}`,
         "item": {
           "@type": "MenuItem",
           "name": item.name,
@@ -90,7 +90,7 @@ export default async function CategoryMenuPage({ params }: { params: Promise<{ c
             "priceCurrency": "USD",
             "price": priceVal,
           },
-          ...(item.image ? { image: `https://redlobstermenu.site${item.image}` } : {}),
+          ...(item.image ? { image: `https://www.redlobstermenu.site${item.image}` } : {}),
         },
       };
     }),

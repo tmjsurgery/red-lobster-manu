@@ -68,7 +68,7 @@ export default async function BlogPostPage(props: Props) {
     "@type": "Article",
     "headline": post.title,
     "description": post.excerpt,
-    "image": `https://redlobstermenu.site${post.image}`,
+    "image": `https://www.redlobstermenu.site${post.image}`,
     "datePublished": new Date(post.date).toISOString(),
     "dateModified": new Date(post.date).toISOString(),
     "author": {
@@ -80,12 +80,12 @@ export default async function BlogPostPage(props: Props) {
       "name": "The Red Lobster Menu Guide",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://redlobstermenu.site/web-app-manifest-192x192.png"
+        "url": "https://www.redlobstermenu.site/web-app-manifest-192x192.png"
       }
     },
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://redlobstermenu.site/blog/${post.slug}`
+      "@id": `https://www.redlobstermenu.site/blog/${post.slug}`
     }
   };
 
@@ -97,19 +97,19 @@ export default async function BlogPostPage(props: Props) {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://redlobstermenu.site/"
+        "item": "https://www.redlobstermenu.site/"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "Blog",
-        "item": "https://redlobstermenu.site/blog"
+        "item": "https://www.redlobstermenu.site/blog"
       },
       {
         "@type": "ListItem",
         "position": 3,
         "name": post.title,
-        "item": `https://redlobstermenu.site/blog/${post.slug}`
+        "item": `https://www.redlobstermenu.site/blog/${post.slug}`
       }
     ]
   };
@@ -119,7 +119,7 @@ export default async function BlogPostPage(props: Props) {
         "@context": "https://schema.org",
         "@type": "Recipe",
         name: post.title,
-        image: [`https://redlobstermenu.site${post.image}`],
+        image: [`https://www.redlobstermenu.site${post.image}`],
         description: post.excerpt,
         author: {
           "@type": "Person",

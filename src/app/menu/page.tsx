@@ -18,7 +18,7 @@ export const metadata = {
     title: "Red Lobster Menu Prices 2026 – Full Food & Calorie List",
     description:
       "Complete 2026 Red Lobster menu price list with calorie counts, seafood platters, lobster, and cheddar biscuits.",
-    url: "https://redlobstermenu.site/menu",
+    url: "https://www.redlobstermenu.site/menu",
     type: "website",
   },
   twitter: {
