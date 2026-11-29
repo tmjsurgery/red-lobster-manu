@@ -39,6 +39,138 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "9",
+    slug: "red-lobster-lunch-menu-under-15-2026",
+    title: "Red Lobster Lunch Menu Under $15 in 2026 - Best Cheap Deals",
+    seoTitle: "Red Lobster Lunch Menu Under $15 in 2026 - Best Cheap Deals",
+    seoDescription: "Red Lobster lunch starts from $11.99 in 2026. Check our 6-item lunch price table under $15 including Walt's Favorite Shrimp, Fish & Chips, hours, and 5 FAQs.",
+    excerpt: "Red Lobster lunch starts from $11.99 in 2026! See the 6 best cheap lunch deals under $15, simple price table, lunch hours, and answers to common questions.",
+    image: "/walts-favorite-shrimp-lunch.webp",
+    author: "Seafood Dining Editorial Team",
+    date: "November 29, 2026",
+    readTime: "4 min read",
+    category: "Lunch Deals",
+    faqs: [
+      {
+        question: "What are Red Lobster lunch hours in 2026?",
+        answer: "Red Lobster serves its lunch menu Monday through Friday from 11:00 AM to 3:00 PM at most U.S. locations."
+      },
+      {
+        question: "What is the cheapest meal on the Red Lobster lunch menu?",
+        answer: "The cheapest lunch deal is the Soup, Salad & Biscuit combo, which starts from $11.99 and includes warm Cheddar Bay Biscuits."
+      },
+      {
+        question: "Do Red Lobster lunch meals come with free Cheddar Bay Biscuits?",
+        answer: "Yes! When you dine inside the restaurant, every lunch meal comes with free, warm Cheddar Bay Biscuits."
+      },
+      {
+        question: "Can I order the cheap lunch menu on Saturday or Sunday?",
+        answer: "No. Most Red Lobster restaurants only offer lunch prices Monday to Friday. On weekends, the full dinner menu is served all day."
+      },
+      {
+        question: "Can I order Red Lobster lunch deals for takeout?",
+        answer: "Yes. You can order lunch items online or by phone for takeout or pickup between 11:00 AM and 3:00 PM on weekdays."
+      }
+    ],
+    content: `
+      <div class="callout-box my-6">
+        <p class="text-base text-gray-800 mb-0 leading-relaxed">
+          <strong>Short Answer:</strong> Red Lobster lunch starts from <strong>$11.99</strong> in 2026 with the popular Soup, Salad &amp; Biscuit meal.<br />
+          Most weekday lunch plates cost under $15 and come with free warm Cheddar Bay Biscuits from 11:00 AM to 3:00 PM.
+        </p>
+      </div>
+
+      <p>Eating good seafood does not have to cost a lot of money. Many people think Red Lobster is only for expensive dinners, but that is not true. If you go during lunch hours on a weekday, you can enjoy fresh shrimp, crispy fish, and warm pasta for a very fair price. In this simple guide, we show you the best cheap Red Lobster lunch deals under $15 in 2026.</p>
+
+      <h2>Red Lobster Lunch Price Table (6 Cheap Meals)</h2>
+      <p>Here are 6 popular lunch meals and their prices in 2026. Prices can vary slightly by city, so check your local store before you order.</p>
+
+      <div class="competitor-table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Lunch Item</th>
+              <th>2026 Price</th>
+              <th>What You Get</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Soup, Salad &amp; Biscuit</strong></td>
+              <td><strong class="text-[#B33A3A]">$11.99</strong></td>
+              <td>Warm soup, fresh green salad, and warm Cheddar Bay Biscuits</td>
+            </tr>
+            <tr>
+              <td><strong>Crispy Cod Sandwich</strong></td>
+              <td><strong class="text-[#B33A3A]">$12.49</strong></td>
+              <td>Fried wild cod on a toasted bun served with crispy fries</td>
+            </tr>
+            <tr>
+              <td><strong>Popcorn Shrimp (Lunch)</strong></td>
+              <td><strong class="text-[#B33A3A]">$12.99</strong></td>
+              <td>Crunchy bite-sized shrimp with cocktail sauce and one side</td>
+            </tr>
+            <tr>
+              <td><strong>Fish &amp; Chips</strong></td>
+              <td><strong class="text-[#B33A3A]">$14.49</strong></td>
+              <td>Beer-battered cod fillet served with golden fries and tartar sauce</td>
+            </tr>
+            <tr>
+              <td><strong>Walt's Favorite Shrimp</strong></td>
+              <td><strong class="text-[#B33A3A]">$14.99</strong></td>
+              <td>Six hand-breaded fried shrimp with cocktail sauce and one side</td>
+            </tr>
+            <tr>
+              <td><strong>Shrimp Linguini Alfredo</strong></td>
+              <td><strong class="text-[#B33A3A]">$15.49</strong></td>
+              <td>Creamy garlic Parmesan pasta topped with tender sautéed shrimp</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Best Cheap Lunch Meals to Order in 2026</h2>
+
+      <h3>1. Soup, Salad &amp; Biscuit ($11.99)</h3>
+      <p>This is the cheapest and best-value meal on the whole lunch menu. Starting at just $11.99, you get a warm bowl of soup like New England Clam Chowder, a fresh salad, and warm biscuits. It is a great choice when you want a light, cozy meal that keeps your bill low.</p>
+
+      <h3>2. Crispy Cod Sandwich ($12.49) &amp; Popcorn Shrimp ($12.99)</h3>
+      <p>If you want a fast and filling lunch under $13, try the Crispy Cod Sandwich for $12.49. It comes with crispy fried fish on a soft bun and a side of fries. Popcorn Shrimp is another easy favorite at $12.99, giving you plenty of crunchy shrimp with one side dish.</p>
+
+      <h3>3. Fish &amp; Chips ($14.49) &amp; Walt's Favorite Shrimp ($14.99)</h3>
+      <p>For classic seafood under $15, order Fish &amp; Chips for $14.49. The fish is crispy on the outside and soft inside, and it comes with fries. You can also pick Walt's Favorite Shrimp for $14.99. You get six large hand-breaded shrimp, cocktail sauce, and your choice of side.</p>
+
+      <h3>4. Shrimp Linguini Alfredo ($15.49)</h3>
+      <p>Shrimp Linguini Alfredo costs $15.49 at lunch, which is just a few cents over $15, and it is still a big bargain compared to dinner prices. The pasta is rich, creamy, and loaded with shrimp. Tip: visit on Tuesday for the weekday Alfredo special to save even more.</p>
+
+      <h2>Easy Ways to Save More Money at Lunch</h2>
+      <p>You can lower your Red Lobster lunch bill with a few simple tricks:</p>
+      <ul>
+        <li><strong>Visit on weekdays:</strong> Lunch prices are served Monday to Friday from 11:00 AM to 3:00 PM.</li>
+        <li><strong>Order water:</strong> Skipping soda saves around $3.50 per person on your check.</li>
+        <li><strong>Enjoy the free biscuits:</strong> Dine-in meals include warm Cheddar Bay Biscuits at no extra cost. Visit our <a href="/menu/biscuits-extras">Cheddar Bay Biscuits page</a> to see biscuit add-on prices, or make them at home with our <a href="/blog/red-lobster-cheddar-bay-biscuits-recipe-at-home">Cheddar Bay Biscuits recipe</a>.</li>
+        <li><strong>Check full prices first:</strong> Want to compare dinner plates and seafood combos? Browse our <a href="/menu">Red Lobster main menu</a> or view the <a href="/lunch-menu">complete lunch menu</a> before you go.</li>
+      </ul>
+
+      <h2>Frequently Asked Questions (FAQs)</h2>
+
+      <h3>1. What are Red Lobster lunch hours in 2026?</h3>
+      <p>Red Lobster serves its lunch menu Monday through Friday from 11:00 AM to 3:00 PM at most locations.</p>
+
+      <h3>2. What is the cheapest meal on the Red Lobster lunch menu?</h3>
+      <p>The cheapest lunch item is the Soup, Salad &amp; Biscuit combo, which starts from $11.99.</p>
+
+      <h3>3. Do Red Lobster lunch meals come with free Cheddar Bay Biscuits?</h3>
+      <p>Yes. When you eat inside the restaurant, every lunch meal comes with free warm Cheddar Bay Biscuits.</p>
+
+      <h3>4. Can I order the cheap lunch menu on Saturday or Sunday?</h3>
+      <p>No. Most Red Lobster stores only offer lunch prices on weekdays. On Saturday and Sunday, full dinner prices are used all day.</p>
+
+      <h3>5. Can I get Red Lobster lunch deals for takeout?</h3>
+      <p>Yes. You can order lunch meals online or by phone for takeout between 11:00 AM and 3:00 PM on weekdays.</p>
+    `,
+  },
+  {
     id: "8",
     slug: "red-lobster-coupons-2026-best-deals-discounts",
     title: "Red Lobster Coupons 2026 - Best Deals & Discounts",
