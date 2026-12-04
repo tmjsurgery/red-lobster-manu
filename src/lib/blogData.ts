@@ -1139,230 +1139,109 @@ export const blogPosts: BlogPost[] = [
   {
     id: "1",
     slug: "red-lobster-cheddar-bay-biscuits-recipe-at-home",
-    title: "Red Lobster Cheddar Bay Biscuits Recipe at Home (Easy Copycat)",
-    seoTitle: "Red Lobster Cheddar Bay Biscuits Recipe (Easy Copycat 2026)",
-    seoDescription: "Bake warm, garlicky, and cheesy Red Lobster Cheddar Bay Biscuits at home in just 20 minutes! Follow this easy 5-step copycat recipe with simple ingredients, chef tips, and FAQs.",
-    excerpt: "Bake warm, garlicky, and cheesy Red Lobster Cheddar Bay Biscuits at home in just 20 minutes! Follow this easy 5-step copycat recipe with simple ingredients, chef tips, and FAQs.",
+    title: "Red Lobster Cheddar Bay Biscuits Recipe at Home",
+    seoTitle: "Red Lobster Cheddar Bay Biscuits Recipe at Home | Copycat Recipe",
+    seoDescription: "Try this easy cheddar bay biscuits recipe to bake warm, cheesy red lobster biscuits at home in 25 minutes. Simple ingredients, step-by-step guide, review, and FAQs.",
+    excerpt: "Want warm, cheesy, and garlicky biscuits without leaving your house? Try this easy cheddar bay biscuits recipe to bake fresh red lobster biscuits at home in under 25 minutes.",
     image: "/red-lobster-cheddar-bay-biscuits-recipe-at-home.jpg",
-    author: "Executive Culinary Team",
-    date: "November 22, 2026",
-    readTime: "6 min read",
+    author: "Seafood Dining Editorial Team",
+    date: "December 4, 2026",
+    readTime: "4 min read",
     category: "Copycat Recipes",
     recipe: {
       prepTime: "PT10M",
-      cookTime: "PT14M",
-      totalTime: "PT24M",
-      yield: "12 biscuits",
+      cookTime: "PT12M",
+      totalTime: "PT25M",
+      yield: "10 to 12 biscuits",
       ingredients: [
-        "2 cups (250g) all-purpose flour, spooned and leveled",
-        "1 tablespoon baking powder (aluminum-free)",
-        "1/2 teaspoon baking soda",
+        "2 cups all-purpose flour",
+        "1 tablespoon baking powder",
         "1 teaspoon garlic powder",
-        "1/2 teaspoon fine kosher salt",
-        "1/4 teaspoon cayenne pepper (secret restaurant flavor enhancer)",
-        "1/2 cup (1 stick / 115g) unsalted butter, ice cold and cubed or grated",
-        "1 1/2 cups (170g) sharp cheddar cheese, freshly shredded from a block",
-        "3/4 to 1 cup (180-240ml) cold buttermilk or whole milk",
-        "1/3 cup (75g) unsalted butter, melted (for the garlic glaze)",
-        "1 teaspoon garlic powder (for the garlic glaze)",
-        "1 1/2 tablespoons fresh Italian flat-leaf parsley, finely chopped",
-        "1/4 teaspoon fine sea salt (for the garlic glaze)"
+        "1/2 teaspoon salt",
+        "1/4 teaspoon cayenne pepper (optional)",
+        "1 cup cold buttermilk",
+        "1/2 cup unsalted butter, melted and slightly cooled",
+        "1 and 1/2 cups freshly shredded sharp cheddar cheese",
+        "3 tablespoons unsalted butter, melted (for the garlic butter)",
+        "1/2 teaspoon garlic powder (for the garlic butter)",
+        "1/2 teaspoon dried parsley (for the garlic butter)",
+        "Pinch of salt (for the garlic butter)"
       ],
       instructions: [
-        "Preheat your oven to 425°F (220°C) and line a large baking sheet with parchment paper.",
-        "In a large mixing bowl, whisk together the flour, baking powder, baking soda, garlic powder, salt, and cayenne pepper. Cut in the cold butter with a pastry blender or fork until small pea-sized crumbs form.",
-        "Gently fold in the freshly shredded sharp cheddar cheese, then pour in the cold buttermilk. Fold with a spatula just until a soft, shaggy dough forms. Do not overmix.",
-        "Using a 1/4-cup scoop, drop 10 to 12 mounds of dough onto the prepared baking sheet spaced 2 inches apart. Bake at 425°F for 12 to 14 minutes until tops are golden brown.",
-        "While baking, whisk together the melted butter, garlic powder, fresh parsley, and sea salt. The second the biscuits emerge from the oven, brush generously with the garlic herb butter. Let rest 2 minutes and serve warm."
-      ],
-      nutrition: {
-        calories: "160 kcal",
-        fatContent: "10g",
-        saturatedFatContent: "6g",
-        carbohydrateContent: "15g",
-        proteinContent: "4g",
-        sodiumContent: "320mg"
-      }
+        "Set your oven to 450°F (230°C) and line a baking sheet with parchment paper.",
+        "Whisk the flour, baking powder, garlic powder, salt, and cayenne pepper in a large bowl.",
+        "Stir the cold buttermilk and melted butter in a small bowl. Tiny butter clumps will form, which keeps the biscuits tender.",
+        "Pour the wet mix into the dry bowl. Stir gently just until combined, then fold in the cheddar cheese without overmixing.",
+        "Use an ice cream scoop or large spoon to drop 10 to 12 mounds of dough onto your baking sheet, leaving two inches between each. Bake for 10 to 12 minutes until golden brown on top.",
+        "Mix the melted butter, garlic powder, parsley, and salt. Brush it generously over the hot biscuits right out of the oven, and serve warm."
+      ]
     },
     faqs: [
       {
-        question: "Can I use regular whole milk instead of buttermilk?",
-        answer: "Yes, absolutely! While buttermilk provides the most tender crumb and a subtle tang, whole milk works wonderfully. You can also make a quick buttermilk substitute by stirring 1 tablespoon of fresh lemon juice or white vinegar into 1 cup of whole milk and letting it rest for 5 minutes before using."
+        question: "Can I make these biscuits without buttermilk?",
+        answer: "Yes! Add 1 tablespoon of lemon juice or white vinegar to a cup, fill it to 1 cup with regular milk, and let it rest for 5 minutes."
       },
       {
-        question: "Can I use pre-shredded packaged cheddar cheese?",
-        answer: "We strongly advise buying a block of sharp or extra-sharp cheddar and shredding it yourself. Pre-shredded cheese is coated with anti-caking agents (like cellulose and cornstarch) that prevent proper melting and can make the biscuit interior dry rather than gooey and rich."
+        question: "Should I shred my own cheddar cheese?",
+        answer: "Yes, freshly grated block cheddar melts much smoother and tastes richer than bagged pre-shredded cheese."
       },
       {
-        question: "Can I bake Cheddar Bay Biscuits in an Air Fryer?",
-        answer: "Yes! Preheat your air fryer to 370°F (188°C). Line the basket with perforated air fryer parchment paper and drop 3 to 4 biscuit mounds, leaving space between them. Air fry for 8 to 10 minutes until puffed and golden brown, then immediately brush with the warm garlic herb butter."
-      },
-      {
-        question: "How do I store and reheat leftover biscuits?",
-        answer: "Allow biscuits to cool completely, then place them in an airtight container. They keep at room temperature for up to 3 days, or in the refrigerator for up to 5 days. To reheat, bake at 350°F (175°C) in an oven or toaster oven for 5 to 7 minutes. Avoid using the microwave, as it makes biscuits rubbery and soggy."
-      },
-      {
-        question: "Can I freeze unbaked biscuit dough or baked biscuits?",
-        answer: "Yes! To freeze unbaked dough, drop scoops onto a parchment-lined tray and freeze until firm (about 1 hour), then transfer into a freezer-safe zip bag for up to 2 months. Bake straight from frozen at 425°F, simply adding 2 to 3 minutes to the baking time. Baked biscuits can also be frozen for up to 3 months and reheated in a 350°F oven."
-      },
-      {
-        question: "Why did my biscuits turn out dense or dry?",
-        answer: "The two most frequent causes are measuring too much flour and overworking the dough. Fluff your flour with a fork, spoon it into the measuring cup, and sweep it level with a knife. When mixing the dough, stir gently with a spatula just until the flour is moistened—kneading or vigorous stirring activates gluten and makes drop biscuits dense."
+        question: "How do I store and reheat leftovers?",
+        answer: "Store them in an airtight container at room temperature for up to 2 days, or refrigerate for 4 days. Reheat in the oven or air fryer for 3 to 4 minutes to bring back the crisp edges."
       }
     ],
     content: `
-      <p>There is a reason why Red Lobster bakes nearly <strong>one million Cheddar Bay Biscuits every single day</strong> across the country. The moment that warm, wicker basket arrives at your table, the irresistible aroma of roasted garlic, sizzling butter, and toasted sharp cheddar fills the air. With their craggy golden tops, fluffy cheesy centers, and glistening garlic herb butter glaze, they are widely considered the undisputed king of restaurant bread baskets.</p>
+      <p>If you have ever eaten at Red Lobster, you know the best part of the meal arrives before your main dish. Warm, cheesy, and garlicky—nothing beats those famous golden biscuits. Good news: you do not need to visit the restaurant to enjoy them. Today, I am sharing an easy <strong>cheddar bay biscuits recipe</strong> so you can bake fresh <strong>red lobster biscuits at home</strong> anytime you want.</p>
 
-      <div id="recipe-card" class="callout-box my-8">
-        <h3 class="text-lg font-black text-[#B33A3A] mb-2 mt-0">Recipe Snapshot: Red Lobster Cheddar Bay Biscuits</h3>
-        <p class="text-sm text-gray-700 mb-0 leading-relaxed">
-          <strong>Prep Time:</strong> 10 Minutes &nbsp;|&nbsp; 
-          <strong>Bake Time:</strong> 12–14 Minutes &nbsp;|&nbsp; 
-          <strong>Total Time:</strong> 24 Minutes &nbsp;|&nbsp; 
-          <strong>Yield:</strong> 10–12 Biscuits &nbsp;|&nbsp; 
-          <strong>Skill Level:</strong> Beginner (No Rolling or Kneading Required!)
-        </p>
-      </div>
+      <h2>1. What are Cheddar Bay Biscuits?</h2>
+      <p>Cheddar Bay Biscuits are the signature warm bread served complimentary at Red Lobster. Unlike regular flaky biscuits that require rolling and cutting, these are drop biscuits. You simply mix a thick dough and scoop it onto a pan. They are packed with sharp cheddar cheese and savory spices, then brushed with warm garlic-herb butter right out of the oven. Every bite is soft inside with lightly crisp, golden edges. If you enjoy browsing <a href="/">redlobstermenu.site</a> for your favorite seafood dishes, this <strong>copycat recipe</strong> brings that same cozy restaurant flavor straight to your kitchen.</p>
 
-      <p>While grocery stores sell pre-packaged Cheddar Bay Biscuit mix boxes, nothing compares to making them <strong>100% from scratch at home</strong>. By using real dairy butter, freshly grated sharp cheddar, and pure buttermilk, your homemade biscuits will taste even fluffier, richer, and more flavorful than the restaurant version—for a fraction of the price!</p>
+      <h2 id="recipe-card">2. Ingredients You Need</h2>
+      <p>You probably already have most of these simple pantry items at home. Make sure your melted butter is slightly cooled before mixing so it blends smoothly with the cold buttermilk. This batch makes 10 to 12 biscuits:</p>
 
-      <h2>Ingredients for Homemade Cheddar Bay Biscuits</h2>
-      <p>You only need simple pantry staples and fresh dairy to recreate this restaurant classic. Here is the exact breakdown for both the flaky biscuit dough and the signature garlic herb butter glaze.</p>
-
-      <h3>For the Cheesy Biscuit Dough:</h3>
+      <h3>For the Dough:</h3>
       <ul>
-        <li><strong>All-Purpose Flour (2 cups / 250g):</strong> Spooned and leveled. Provides the perfect tender structure without being overly heavy.</li>
-        <li><strong>Baking Powder (1 tablespoon):</strong> Ensures a rapid, airy rise and fluffy biscuit crumb. Use aluminum-free baking powder for the cleanest flavor.</li>
-        <li><strong>Baking Soda (1/2 teaspoon):</strong> Reacts with the buttermilk for extra tenderness and golden-brown browning.</li>
-        <li><strong>Garlic Powder (1 teaspoon):</strong> Infuses savory garlic flavor right into the biscuit base.</li>
-        <li><strong>Fine Kosher Salt (1/2 teaspoon):</strong> Enhances all the buttery and cheesy notes.</li>
-        <li><strong>Cayenne Pepper (1/4 teaspoon):</strong> The secret restaurant nuance! It doesn't make the biscuit spicy; it simply adds depth that cuts through the rich cheddar.</li>
-        <li><strong>Unsalted Butter (1/2 cup / 1 stick, 115g):</strong> Must be <em>ice cold</em>. Cut into tiny cubes or grate using a cheese grater.</li>
-        <li><strong>Sharp Cheddar Cheese (1 1/2 cups / 170g):</strong> Freshly grated from a block. Sharp or extra-sharp cheddar gives that bold signature flavor.</li>
-        <li><strong>Cold Buttermilk or Whole Milk (3/4 to 1 cup / 180–240ml):</strong> Keeps the dough moist and tender. Cold temperature is essential.</li>
+        <li>2 cups all-purpose flour</li>
+        <li>1 tablespoon baking powder</li>
+        <li>1 teaspoon garlic powder</li>
+        <li>1/2 teaspoon salt</li>
+        <li>1/4 teaspoon cayenne pepper (optional)</li>
+        <li>1 cup cold buttermilk</li>
+        <li>1/2 cup unsalted butter, melted and slightly cooled</li>
+        <li>1 and 1/2 cups freshly shredded sharp cheddar cheese</li>
       </ul>
 
-      <h3>For the Iconic Garlic Herb Butter Glaze:</h3>
+      <h3>For the Garlic Butter:</h3>
       <ul>
-        <li><strong>Unsalted Butter (1/3 cup / 5 1/3 tablespoons, 75g):</strong> Melted until hot and silky.</li>
-        <li><strong>Garlic Powder (1 teaspoon):</strong> Granulated garlic powder dissolves evenly into the melted butter.</li>
-        <li><strong>Fresh Italian Flat-Leaf Parsley (1 1/2 tablespoons, finely chopped):</strong> Adds vibrant green color and fresh herbal aroma (can substitute with 1 tsp dried parsley flakes).</li>
-        <li><strong>Fine Sea Salt (1/4 teaspoon):</strong> Brings out the savory garlic richness.</li>
+        <li>3 tablespoons unsalted butter, melted</li>
+        <li>1/2 teaspoon garlic powder</li>
+        <li>1/2 teaspoon dried parsley</li>
+        <li>Pinch of salt</li>
       </ul>
 
-      <h2>The 5 Easy Steps to Bake Cheddar Bay Biscuits at Home</h2>
-      <p>Because these are <em>drop biscuits</em>, there is zero dough rolling, cookie cutters, or messy floured countertops. Follow these 5 foolproof steps to achieve restaurant perfection in 20 minutes:</p>
+      <h2>3. How to Make at Home - Step by Step</h2>
+      <p>Making <strong>red lobster biscuits at home</strong> takes less than 25 minutes. Follow these easy steps:</p>
 
-      <h3>Step 1: Prep &amp; Preheat the Oven</h3>
-      <p>Preheat your oven to <strong>425°F (220°C)</strong>. Line a large rimmed baking sheet with parchment paper or a silicone baking mat. A high baking temperature is the secret to getting a quick oven spring, creating a crisp golden exterior while keeping the center cloud-soft.</p>
+      <p><strong>Step 1: Preheat the oven.</strong> Set your oven to 450°F (230°C) and line a baking sheet with parchment paper.</p>
+      <p><strong>Step 2: Mix dry ingredients.</strong> Whisk the flour, baking powder, garlic powder, salt, and cayenne pepper in a large bowl.</p>
+      <p><strong>Step 3: Mix wet ingredients.</strong> Stir the cold buttermilk and melted butter in a small bowl. Tiny butter clumps will form—that keeps the biscuits tender!</p>
+      <p><strong>Step 4: Fold in cheese.</strong> Pour the wet mix into the dry bowl. Stir gently just until combined, then fold in the cheddar cheese. Do not overmix, or the biscuits will turn dense.</p>
+      <p><strong>Step 5: Scoop and bake.</strong> Use an ice cream scoop or large spoon to drop 10 to 12 mounds of dough onto your baking sheet, leaving two inches between each. Bake for 10 to 12 minutes until golden brown on top.</p>
+      <p><strong>Step 6: Brush with butter.</strong> Mix the melted butter, garlic powder, parsley, and salt. Brush it generously over the hot biscuits right out of the oven, and serve warm!</p>
 
-      <h3>Step 2: Whisk Dry Ingredients &amp; Cut In Cold Butter</h3>
-      <p>In a large mixing bowl, thoroughly whisk together the flour, baking powder, baking soda, garlic powder, salt, and cayenne pepper. Next, add the diced or grated ice-cold butter. Using a pastry blender, two forks, or your fingertips, cut the butter into the flour mixture until coarse crumbs the size of small peas form. Those little butter pockets will melt in the oven, creating steam that yields a flaky, tender texture.</p>
+      <h2>4. My Honest Review</h2>
+      <p>Honestly, this <strong>copycat recipe</strong> surprised me the very first time I made it. I expected homemade biscuits to taste dry compared to the restaurant version, but they turned out soft, buttery, and loaded with cheesy flavor. My whole family finished the tray in ten minutes! Using freshly shredded cheddar and brushing the garlic butter on while the biscuits are hot makes all the difference. For a quick 25-minute bake with zero fancy tools, this <strong>cheddar bay biscuits recipe</strong> tastes amazingly close to the real thing—and eating them fresh off your own pan is hard to beat.</p>
 
-      <h3>Step 3: Fold In Cheddar &amp; Cold Buttermilk</h3>
-      <p>Toss the freshly shredded sharp cheddar cheese into the bowl until the shreds are lightly coated with flour. Pour in 3/4 cup of the cold buttermilk. Using a silicone spatula or wooden spoon, gently fold the mixture just until a soft, sticky, shaggy dough comes together. If the dough seems too dry and floury at the bottom, stir in the remaining 1/4 cup of buttermilk one tablespoon at a time. <em>Pro tip:</em> Do not overmix or knead the dough—stopping as soon as the flour is incorporated guarantees maximum tenderness.</p>
+      <h2>Frequently Asked Questions</h2>
 
-      <h3>Step 4: Drop Dough &amp; Bake Until Golden</h3>
-      <p>Using a 1/4-cup measuring cup or a large spring-loaded ice cream scoop, drop 10 to 12 generous mounds of dough onto your prepared baking sheet, leaving approximately 2 inches of space between each biscuit. Keep the tops rough and craggy—those ridges create delicious crispy cheese peaks! Place the baking sheet on the center oven rack and bake at <strong>425°F for 12 to 14 minutes</strong>, until the tops are golden brown and the cheese edges are lightly toasted.</p>
+      <h3>1. Can I make these biscuits without buttermilk?</h3>
+      <p>Yes! Add 1 tablespoon of lemon juice or white vinegar to a cup, fill it to 1 cup with regular milk, and let it rest for 5 minutes.</p>
 
-      <h3>Step 5: Brush with Hot Garlic Herb Butter Glaze</h3>
-      <p>While the biscuits are in their final 2 minutes of baking, whisk together the melted butter, garlic powder, chopped fresh parsley, and sea salt in a small bowl. The exact moment the biscuits come out of the oven steaming hot, brush all of the garlic herb butter generously over the tops with a silicone pastry brush. Allow them to rest for 2 to 3 minutes so the glaze absorbs deeply into the hot, porous crumb. Serve immediately while piping hot!</p>
+      <h3>2. Should I shred my own cheddar cheese?</h3>
+      <p>Yes, freshly grated block cheddar melts much smoother and tastes richer than bagged pre-shredded cheese.</p>
 
-      <h2>Baker's Pro Tips for Bakery-Quality Biscuits</h2>
-      <p>Elevate your homemade biscuits from good to legendary by keeping these five professional baking secrets in mind:</p>
-      <ul>
-        <li><strong>Keep everything ice cold:</strong> Use butter straight from the freezer or refrigerator. If your kitchen is warm, pop the bowl of dough into the fridge for 10 minutes before dropping onto the pan. Cold butter creates steam pockets during baking, which equals ultra-fluffy biscuits.</li>
-        <li><strong>Always grate cheese from a solid block:</strong> Packaged pre-shredded cheese contains anti-caking starches that mute the cheese flavor and prevent that decadent, gooey melt. Freshly grated sharp cheddar makes a noticeable difference.</li>
-        <li><strong>Never roll or knead drop biscuits:</strong> Unlike Southern rolled biscuits, drop biscuits rely on minimal handling. Over-handling develops gluten, making the biscuits chewy and dense instead of crumbly and light.</li>
-        <li><strong>The double-glaze technique:</strong> Brush 75% of the garlic butter on the biscuits immediately as they leave the oven. Then, right before you bring the platter to the dining table, brush the remaining warm butter over the tops for a breathtaking, glistening finish.</li>
-        <li><strong>Reheat in the oven, never the microwave:</strong> If you have leftovers, reheat them at 350°F (175°C) in an oven or toaster oven for 5 minutes. The microwave will make them gummy, but the oven restores their crispy golden crust.</li>
-      </ul>
-
-      <h2>Nutritional Breakdown per Biscuit</h2>
-      <p>Here is the nutritional estimation for one homemade Cheddar Bay Biscuit based on a 12-biscuit batch:</p>
-
-      <div class="competitor-table-container">
-        <table>
-          <thead>
-            <tr>
-              <th>Nutrient</th>
-              <th>Amount Per Biscuit</th>
-              <th>% Daily Value</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Calories</strong></td>
-              <td>160 kcal</td>
-              <td>8%</td>
-            </tr>
-            <tr>
-              <td><strong>Total Fat</strong></td>
-              <td>10 g</td>
-              <td>13%</td>
-            </tr>
-            <tr>
-              <td><strong>Saturated Fat</strong></td>
-              <td>6 g</td>
-              <td>30%</td>
-            </tr>
-            <tr>
-              <td><strong>Cholesterol</strong></td>
-              <td>25 mg</td>
-              <td>8%</td>
-            </tr>
-            <tr>
-              <td><strong>Sodium</strong></td>
-              <td>320 mg</td>
-              <td>14%</td>
-            </tr>
-            <tr>
-              <td><strong>Total Carbohydrates</strong></td>
-              <td>15 g</td>
-              <td>5%</td>
-            </tr>
-            <tr>
-              <td><strong>Dietary Fiber</strong></td>
-              <td>1 g</td>
-              <td>4%</td>
-            </tr>
-            <tr>
-              <td><strong>Protein</strong></td>
-              <td>4 g</td>
-              <td>8%</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h2>What to Pair with Cheddar Bay Biscuits</h2>
-      <p>While these biscuits are heavenly eaten warm right off the tray, they pair exceptionally well with classic seafood entrees and hearty comfort meals:</p>
-      <ul>
-        <li><strong>New England Clam Chowder:</strong> The ultimate restaurant pairing. Break open a warm biscuit and dip it into rich, creamy chowder.</li>
-        <li><strong>Garlic Shrimp Scampi:</strong> Use the biscuit to soak up every drop of white wine and garlic butter sauce remaining on your plate.</li>
-        <li><strong>Lobster Bisque &amp; Crab Feasts:</strong> The sharp cheddar and savory garlic balance the sweet delicacy of fresh Maine lobster and snow crab legs.</li>
-        <li><strong>Weekday Soups &amp; Chilis:</strong> Pair with homemade tomato basil soup, beef chili, or chicken pot pie for an elevated family dinner.</li>
-      </ul>
-
-      <h2>Frequently Asked Questions (FAQs)</h2>
-
-      <h3>Can I make Cheddar Bay Biscuits using regular whole milk?</h3>
-      <p>Yes! While buttermilk provides the best tender crumb and subtle tang, whole milk produces fantastic results. You can also make a quick buttermilk substitute by adding 1 tablespoon of fresh lemon juice or white vinegar to 1 cup of whole milk and letting it sit for 5 minutes before mixing.</p>
-
-      <h3>Can I make these biscuits in an Air Fryer?</h3>
-      <p>Yes. Preheat your air fryer to 370°F (188°C). Place a piece of perforated parchment paper in the basket and drop 3 to 4 biscuits with space in between. Air fry for 8 to 10 minutes until puffed and golden brown, then immediately brush with warm garlic herb butter.</p>
-
-      <h3>How do I keep my biscuits from turning out dense?</h3>
-      <p>Dense biscuits are almost always caused by either measuring too much flour (scooping directly with the measuring cup packs the flour down) or overmixing the dough. Spoon and level your flour, and gently fold with a spatula just until the dry flour disappears.</p>
-
-      <h3>Can I freeze unbaked dough or baked biscuits?</h3>
-      <p>Both freeze beautifully! For unbaked dough, drop scoops onto a parchment sheet and freeze until solid, then store in a freezer bag for up to 2 months. Bake from frozen at 425°F, adding 2 to 3 minutes to the timer. Baked biscuits can be frozen for up to 3 months and rewarmed in a 350°F oven.</p>
-
-      <h3>Can I make this recipe gluten-free?</h3>
-      <p>Yes. Simply substitute the all-purpose flour with a high-quality 1:1 gluten-free baking flour blend that contains xanthan gum (such as King Arthur Measure for Measure or Bob's Red Mill 1-to-1). The cheese and garlic butter ensure they stay wonderfully moist.</p>
-
-      <h2>Conclusion</h2>
-      <p>With just 10 minutes of hands-on prep and zero kneading, you can bring the magic of Red Lobster right to your kitchen table anytime. These homemade Cheddar Bay Biscuits are flaky, buttery, bursting with sharp cheddar, and coated in that unforgettable garlic herb butter that makes everyone ask for seconds. Bake a batch tonight, and enjoy the warmest, cheesiest comfort food imaginable!</p>
+      <h3>3. How do I store and reheat leftovers?</h3>
+      <p>Store them in an airtight container at room temperature for up to 2 days, or refrigerate for 4 days. Reheat in the oven or air fryer for 3 to 4 minutes to bring back the crisp edges.</p>
     `,
   },
   {
